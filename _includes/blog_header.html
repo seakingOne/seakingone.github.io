@@ -25,7 +25,6 @@
             </div>
             <div id="navbar" class="navbar-collapse collapse">
                 <ul class="nav navbar-nav navbar-right">
-                    <li><a href="{{ "/blog/" | prepend: site.baseurl }}">Blog</a></li>
                     {% for tag in site.data.blog %}
                         {% if page.title == tag.name %}
                         <li class="active">
